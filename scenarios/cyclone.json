@@ -1,0 +1,15 @@
+{
+  "name": "Coastal Cyclone",
+  "topology": "medium",
+  "description": "Fictional coastal storm disables regional links while emergency traffic spikes. NetRescue prioritizes hospitals and dispatch over streaming.",
+  "failed_links": ["HUB1--R1", "R1--R4", "R3--R6"],
+  "failed_nodes": [],
+  "congestion": [
+    {"link_id": "HUB1--R2", "extra_load_mbps": 18.0},
+    {"link_id": "R2--R5", "extra_load_mbps": 15.0}
+  ],
+  "bandwidth_reductions": [
+    {"link_id": "R4--HOSP1", "reduction_pct": 35.0}
+  ],
+  "overload_threshold_pct": 120.0
+}

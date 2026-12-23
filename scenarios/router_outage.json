@@ -1,0 +1,12 @@
+{
+  "name": "Central Router Outage",
+  "topology": "medium",
+  "description": "Major central communication hub R2 goes offline, forcing multiple critical and essential flows onto alternate paths.",
+  "failed_links": [],
+  "failed_nodes": ["R2"],
+  "congestion": [
+    {"link_id": "R1--R4", "extra_load_mbps": 12.0}
+  ],
+  "bandwidth_reductions": [],
+  "overload_threshold_pct": 120.0
+}

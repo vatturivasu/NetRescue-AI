@@ -1,0 +1,17 @@
+{
+  "name": "Festival Traffic Surge",
+  "topology": "medium",
+  "description": "Massive fictional festival streaming and residential demand creates heavy congestion across central links.",
+  "failed_links": [],
+  "failed_nodes": [],
+  "congestion": [
+    {"link_id": "HUB1--R2", "extra_load_mbps": 35.0},
+    {"link_id": "R2--R5", "extra_load_mbps": 30.0},
+    {"link_id": "R3--RES1", "extra_load_mbps": 25.0},
+    {"link_id": "R5--BANK1", "extra_load_mbps": 20.0}
+  ],
+  "bandwidth_reductions": [
+    {"link_id": "R5--EMERG1", "reduction_pct": 40.0}
+  ],
+  "overload_threshold_pct": 115.0
+}

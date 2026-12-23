@@ -1,0 +1,15 @@
+{
+  "name": "Cascading Network Collapse",
+  "topology": "medium",
+  "description": "Primary link failure pushes heavy offered load onto backup paths exceeding 120% capacity. Advance steps to observe real secondary overload failures.",
+  "failed_links": ["HUB1--R1"],
+  "failed_nodes": [],
+  "congestion": [
+    {"link_id": "HUB1--R2", "extra_load_mbps": 70.0},
+    {"link_id": "R2--R5", "extra_load_mbps": 55.0}
+  ],
+  "bandwidth_reductions": [
+    {"link_id": "HUB1--R3", "reduction_pct": 30.0}
+  ],
+  "overload_threshold_pct": 120.0
+}
